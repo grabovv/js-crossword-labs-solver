@@ -1,7 +1,7 @@
 # Crosswordlabs-Solver
 
 ## What it is?
-Simple JS script which allows quickly solve any crossword at https://croswordlabs.com
+Simple JS script which allows quickly solve any crossword at [https://croswordlabs.com](https://crosswordlabs.com/)
 
 
 ## How to use it?
